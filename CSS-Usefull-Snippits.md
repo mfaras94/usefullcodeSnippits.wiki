@@ -1,4 +1,5 @@
-Limit text length to n lines using CSS
+## Limit text length to n lines using CSS
+```css
 
 .text {
    overflow: hidden;
@@ -7,3 +8,19 @@ Limit text length to n lines using CSS
            line-clamp: 2; 
    -webkit-box-orient: vertical;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```

@@ -1,4 +1,4 @@
-## Limit text length to n lines using CSS
+## Limit text length to n lines using Js
 
 ```javascript
 

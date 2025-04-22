@@ -1,4 +1,4 @@
-```
+```javascript
 const toggleThemeBtn = document.querySelector(".toggle-theme");
 const prefersScheme = window.matchMedia(
   "(prefers-color-scheme: light)"
